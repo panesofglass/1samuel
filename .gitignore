@@ -1,5 +1,6 @@
 # Build output
 deck/slides.html
+deck/figures/previews/*.svg
 
 # Python
 __pycache__/

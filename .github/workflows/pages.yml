@@ -24,6 +24,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Build figures
+        working-directory: deck/figures/previews
+        run: |
+          python make_previews.py
+          python -m unittest -v test_previews
+
       - name: Build deck
         working-directory: deck
         run: python build_deck.py

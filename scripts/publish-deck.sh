@@ -1,20 +1,19 @@
 #!/usr/bin/env bash
-# Build the deck and force-push it to the gh-pages orphan branch.
+# Build the figures and deck, then force-push the site to the gh-pages branch.
 # Usage: scripts/publish-deck.sh [remote]   (default remote: origin)
+# Works in git-bash on Windows and in any POSIX shell.
 set -euo pipefail
 
 root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 remote=${1:-origin}
 site="$root/.gh-pages-build"
 
-echo "==> Build and test"
-cd "$root/deck"
-python build_deck.py
-python -m unittest -q test_deck
+bash "$root/scripts/build-deck.sh"
 
 echo "==> Stage site"
 rm -rf "$site"
 mkdir -p "$site"
+cd "$root/deck"
 cp slides.html deck.css "$site"/
 cp -r vendor figures "$site"/
 cp .nojekyll "$site"/
