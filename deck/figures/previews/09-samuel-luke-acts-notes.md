@@ -1,0 +1,6 @@
+- **Oppression and longing:** Both stories open with oppression that feels like exile. God’s people long for him to be with them (Judg 21:25; 1 Sam 1; Luke 1–2).
+- **Births and songs:** Hannah bears Samuel; Elizabeth bears John; Mary bears Jesus. Samuel and John prepare the way, while Hannah’s and Mary’s songs announce reversal (1 Sam 1–2; Luke 1–2).
+- **The upside-down center:** Saul dies and David’s house rises. Jesus is crowned and enthroned on the cross, not on a royal throne (1 Sam 31; 2 Sam 7; Luke 23; Acts 2:32–36).
+- **Exile becomes restoration:** David’s exile and return foreshadow Jesus’ death and resurrection. Apparent exile becomes the path to restoration (2 Sam 15–19; Luke 24).
+- **The true King:** Judges ends with no king and everyone doing what is right in their own eyes. Jesus and his Church show what is right in God’s eyes (Judg 21:25; Acts 2:42–47).
+- **The kingdom reaches creation:** The Spirit forms a people from the nations. Jesus’ reign aims at the restoration of all things (Acts 2; 3:19–21; 10–28).

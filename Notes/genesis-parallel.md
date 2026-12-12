@@ -1,0 +1,3 @@
+## Hypothesis
+
+1&2 Samuel + 1&2 Kings follows Genesis 12-ff. 1&2 Samuel starts with parallel or Hannah to Sarah and the birth of Isaac = Samuel. Samuel is a transition figure, similar to both Moses and Samson (in some ways), with Saul and David as Esau and Jacob. Jacob is forced to flee but is eventually reconciled and comes back. Then the kingdom split is alike to the two paths of Joseph (Ephraim) and Judah. 

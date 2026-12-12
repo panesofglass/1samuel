@@ -1,0 +1,145 @@
+/* Palette and type shared with the reader at ~/Code/bible/reader/styles.css.
+   The :root block below is copied verbatim from that file's light theme, so
+   this deck looks like the reading site without depending on it.
+
+   If this deck ever moves inside that repo, delete the "Shared palette" block
+   and link ../../reader/styles.css instead -- the reader file states these
+   values, and one copy is better than two. */
+
+/* ---------------------------------------------------------- Shared palette */
+
+:root {
+	--page: #fbfaf7;
+	--ink: #1d1c19;
+	--ink-soft: #56534c;
+	--ink-faint: #8c877d;
+	--rule: #e2ded4;
+	--accent: #8a5a2b;
+	--accent-soft: #f0e4d4;
+	--serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+	--ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ------------------------------------------------------------- reveal map */
+
+:root {
+	--r-background-color: var(--page);
+	--r-main-color: var(--ink);
+	--r-heading-color: var(--ink);
+	--r-main-font: var(--serif);
+	--r-heading-font: var(--serif);
+	--r-main-font-size: 30px;
+	--r-heading-text-transform: none;
+	--r-heading-font-weight: 700;
+	--r-heading-letter-spacing: 0;
+	--r-heading-text-shadow: none;
+	--r-block-margin: 0.9em;
+	--r-link-color: var(--accent);
+	--r-link-color-hover: var(--accent);
+}
+
+.reveal { background: var(--page); }
+
+.reveal h1 { font-size: 2.1em; }
+.reveal h2 { font-size: 1.5em; line-height: 1.25; margin-bottom: 0.8em; }
+.reveal h3 { font-size: 1.2em; color: var(--accent); margin-bottom: 0.7em; }
+
+.reveal p { font-size: 0.95em; line-height: 1.55; }
+
+.reveal ul { display: block; width: 88%; margin: 0 auto; }
+.reveal li { font-size: 0.95em; line-height: 1.5; margin-bottom: 0.7em; }
+
+/* Figures carry structure the bullets cannot: the letter's shape on Slide 8,
+   and the intended order on Slide 7's dive. Sized in px rather than vh
+   because a slide is a fixed 1100x700 box that reveal scales to the window;
+   vh would measure the window instead of the slide. */
+.reveal figure { margin: 0.6em 0 0; }
+.reveal figure img { max-width: 880px; max-height: 250px; }
+.reveal figcaption {
+	font-family: var(--ui);
+	font-size: 0.55em;
+	line-height: 1.4;
+	color: var(--ink-faint);
+	margin-top: 0.6em;
+}
+
+/* Slides that pair bullets with a diagram: two columns, so neither the list nor
+   the figure runs off the fixed 960x700 slide box. The column widths and type
+   size below were fitted by measuring the rendered deck in headless Edge, not
+   by guessing. Without this, the olive tree, the mystery, and the reversal
+   slides each pushed their figure 240-340px past the bottom edge. */
+.reveal .slides section:not(.title-art):has(> figure) {
+	display: grid;
+	grid-template-columns: 1.12fr 0.98fr;
+	grid-template-rows: auto 1fr;
+	column-gap: 22px;
+	align-content: start;
+}
+.reveal .slides section:not(.title-art):has(> figure) > h2,
+.reveal .slides section:not(.title-art):has(> figure) > h3 {
+	grid-column: 1 / -1;
+}
+.reveal .slides section:not(.title-art):has(> figure) > ul {
+	grid-column: 1;
+	grid-row: 2;
+	width: auto;
+	margin: 0;
+}
+.reveal .slides section:not(.title-art):has(> figure) > ul > li {
+	font-size: 0.72em;
+	line-height: 1.32;
+	margin-bottom: 0.34em;
+}
+.reveal .slides section:not(.title-art):has(> figure) > figure {
+	grid-column: 2;
+	grid-row: 2;
+	margin: 0;
+	align-self: start;
+}
+.reveal .slides section:not(.title-art):has(> figure) > figure img {
+	max-width: 100%;
+	max-height: 300px;
+}
+
+/* Visual slides with no bullets: the figure takes the full width, so it is
+   about twice the size it was in the right-hand column. */
+.reveal .slides section:not(.title-art):not(:has(> ul)):has(> figure) {
+	display: block;
+}
+.reveal .slides section:not(.title-art):not(:has(> ul)):has(> figure) > figure {
+	width: 100%;
+}
+.reveal .slides section:not(.title-art):not(:has(> ul)):has(> figure) > figure img {
+	width: 100%;
+	max-width: 100%;
+	max-height: 520px;
+	object-fit: contain;
+}
+.reveal .slides section:not(.title-art):has(> figure) > figure figcaption {
+	font-size: 0.5em;
+}
+
+/* Appendix slides are reference material, not projected teaching. The key-terms
+   list is six wrapped definitions and ran 68px past the 700px box at full body
+   size, so it gets the same tightened leading as the figure slides. */
+.reveal .slides section[data-visibility="hidden"] > ul {
+	width: 94%;
+}
+.reveal .slides section[data-visibility="hidden"] > ul > li {
+	font-size: 0.74em;
+	line-height: 1.34;
+	margin-bottom: 0.32em;
+}
+
+.reveal .title-art h1 { margin-bottom: 0.4em; }
+.reveal .title-art figure img { max-height: 380px; border: 1px solid var(--rule); }
+
+.reveal .progress { color: var(--accent); }
+.reveal .controls { color: var(--accent); }
+.reveal .slide-number { background: transparent; color: var(--ink-faint); }
+
+/* Speaker notes are read, not projected: the interface font is easier at
+   length than the serif, and the deck's own margins do not apply. */
+.reveal .notes { font-family: var(--ui); font-size: 1em; line-height: 1.5; color: var(--ink); }
+.reveal .notes p { font-size: 1em; }
+.reveal .notes li { font-size: 1em; }

@@ -1,0 +1,5 @@
+- **Prophet + Priest:** Samuel is born, called, and serves before God. Eli’s corrupt house loses the ark, then Samuel leads its return (1 Sam 1–7).
+- **King:** Saul rises and falls. David is chosen, hunted, and made king. God establishes David’s house (1 Sam 8–2 Sam 9).
+- **House + Temple:** David’s royal house and Solomon’s temple form the peak. God dwells with his people in the land (2 Sam 7; 21–24; 1 Kgs 1–11).
+- **Prophet:** Elijah and Elisha confront rebellious kings and preserve God’s word as the kingdom divides (1 Kgs 12–2 Kgs 7).
+- **House exiled:** Israel falls, then Judah falls. The temple is destroyed and the royal line goes into exile (2 Kgs 8–25).

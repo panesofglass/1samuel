@@ -1,0 +1,4 @@
+- **One axis:** Samuel, Saul, and David share one chapter axis, 1 Samuel 1–31.
+- **Samuel, chapters 1–25:** The prophet and priest serves across the whole first half of the book.
+- **Saul, chapters 8–31:** Saul rises at the people’s demand, then falls and dies at chapter 31.
+- **David, chapters 16–31:** David appears late and keeps rising while Saul declines.

@@ -1,0 +1,4 @@
+- **Preserved deliverers:** Moses and Samuel are preserved and called before Israel’s public deliverance begins (Exod 1–3; 1 Sam 1–3).
+- **God with his people:** The tabernacle and priesthood correspond to the Davidic house and Solomon’s temple at the center (Exod 25–40; 2 Sam 7; 1 Kgs 5–8).
+- **Leaders and prophets:** Joshua leads into the land; David receives the kingdom; Elijah and Elisha later confront rebellious kings (Josh 23–24; 1 Kgs 17–2 Kgs 7).
+- **Exile:** Judges ends with no king and self-rule; Kings ends with Israel and Judah exiled and the temple destroyed (Judg 21:25; 2 Kgs 17; 25).

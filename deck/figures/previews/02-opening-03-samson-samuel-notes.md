@@ -1,0 +1,4 @@
+- **Eli:** In this approximate timeline, Eli judges for 40 years, starting about 20 years before the births (1 Sam 4:18).
+- **Births:** Samson and Samuel are born near the same year to barren mothers (Judg 13:2–5; 1 Sam 1:2–11).
+- **Nazirite parallels:** Samson is called a Nazirite; Hannah vows no razor will touch Samuel’s head (Judg 13:5; 1 Sam 1:11).
+- **Battles:** At Aphek, Eli dies and the ark is captured. Near Ebenezer, Samson destroys Dagon’s temple; Samuel leads Israel (1 Sam 4; 7; Judg 16).

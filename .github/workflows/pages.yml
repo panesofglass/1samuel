@@ -1,0 +1,50 @@
+name: Deploy deck to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build deck
+        working-directory: deck
+        run: python build_deck.py
+
+      - name: Run tests
+        working-directory: deck
+        run: python -m unittest -v test_deck
+
+      - name: Stage site
+        run: |
+          mkdir -p _site
+          cp deck/slides.html deck/deck.css _site/
+          cp -r deck/vendor deck/figures _site/
+          cp deck/.nojekyll _site/
+          find _site/figures -type f ! -name '*.svg' ! -name '*.jpg' ! -name '*.png' -delete
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./_site
+          force_orphan: true
+          commit_message: "Deploy deck ${{ github.sha }}"

@@ -1,0 +1,5 @@
+- **A promised family:** Sarah and Isaac begin the line; Jacob is chosen over Esau; Jacob becomes Israel and fathers the twelve tribes (Gen 17–35).
+- **Family conflict:** Joseph and Judah preserve the family through rivalry, famine, and the move into Egypt (Gen 37–50).
+- **A nation:** Exodus repeats the family pattern on a national scale: deliverance, covenant, tabernacle, land, then the chaos of Judges (Exod 1–Judg 21).
+- **A kingdom:** Samuel and Kings repeat it again: Samuel, David, David’s house and the temple, division, prophetic conflict, and exile (1 Sam 1–2 Kgs 25).
+- **Typology:** The arcs align recurring themes and turning points. They do not claim that every story beat has the same meaning.

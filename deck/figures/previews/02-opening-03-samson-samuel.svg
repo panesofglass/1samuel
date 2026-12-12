@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+<title id="title">Samson and Samuel within one chronology</title>
+<desc id="desc">Eli&#x27;s forty years begin about twenty years before the births of Samson and Samuel; the dates are approximate.</desc>
+<rect width="1100" height="500" fill="#fbfaf7"/>
+<style>
+.title { font: 700 22px 'Segoe UI', Arial, sans-serif; letter-spacing: 2.5px; fill: #1d1c19; }
+.subtitle { font: 14px 'Segoe UI', Arial, sans-serif; fill: #56534c; }
+.letter { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #fbfaf7; text-anchor: middle; dominant-baseline: central; }
+.label { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1d1c19; text-anchor: middle; }
+.role { font: 700 9.5px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; fill: #3e6472; text-anchor: middle; }
+.ref { font: 10px 'Segoe UI', Arial, sans-serif; fill: #8c877d; text-anchor: middle; }
+.footer { font: 11px 'Segoe UI', Arial, sans-serif; fill: #8c877d; }
+.samuel { fill: none; stroke: #8a5a2b; stroke-width: 4; stroke-linecap: round; }
+.kings { fill: none; stroke: #556b5d; stroke-width: 4; stroke-linecap: round; }
+.exodus { fill: none; stroke: #3e6472; stroke-width: 4; stroke-linecap: round; }
+.genesis { fill: none; stroke: #7b6b93; stroke-width: 4; stroke-linecap: round; }
+.luke { fill: none; stroke: #7b6b93; stroke-width: 4; stroke-linecap: round; }
+.book { font: 700 12px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; fill: #56534c; }
+.samuel-point { fill: #8a5a2b; stroke: #fbfaf7; stroke-width: 2; }
+.arc-samuel { fill: none; stroke: #8a5a2b; stroke-width: 4; stroke-linecap: round; }
+.arc-saul { fill: none; stroke: #556b5d; stroke-width: 4; stroke-linecap: round; }
+.arc-david { fill: none; stroke: #3e6472; stroke-width: 4; stroke-linecap: round; }
+.arc-eli { fill: none; stroke: #8a5a2b; stroke-width: 4; stroke-linecap: round; }
+.arc-samson { fill: none; stroke: #7b6b93; stroke-width: 4; stroke-linecap: round; }
+.arc-samuel-tl { fill: none; stroke: #3e6472; stroke-width: 4; stroke-linecap: round; }
+.arc-samuel-point { fill: #8a5a2b; stroke: #fbfaf7; stroke-width: 2; }
+.arc-saul-point { fill: #556b5d; stroke: #fbfaf7; stroke-width: 2; }
+.arc-david-point { fill: #3e6472; stroke: #fbfaf7; stroke-width: 2; }
+.arc-eli-point { fill: #8a5a2b; stroke: #fbfaf7; stroke-width: 2; }
+.arc-samson-point { fill: #7b6b93; stroke: #fbfaf7; stroke-width: 2; }
+.arc-samuel-tl-point { fill: #3e6472; stroke: #fbfaf7; stroke-width: 2; }
+.event-point { fill: #1d1c19; stroke: #fbfaf7; stroke-width: 2; }
+.axis { stroke: #cfc9bd; stroke-width: 1.5; }
+.tick { stroke: #cfc9bd; stroke-width: 1; }
+.tick-label { font: 9.5px 'Segoe UI', Arial, sans-serif; fill: #8c877d; text-anchor: middle; }
+.event-ref { font: 9.5px 'Segoe UI', Arial, sans-serif; fill: #8c877d; }
+.fill-samuel { fill: #8a5a2b; }
+.fill-saul { fill: #556b5d; }
+.fill-david { fill: #3e6472; }
+.fill-eli { fill: #8a5a2b; }
+.fill-samson { fill: #7b6b93; }
+.fill-samuel-tl { fill: #3e6472; }
+.kings-point { fill: #556b5d; stroke: #fbfaf7; stroke-width: 2; }
+.exodus-point { fill: #3e6472; stroke: #fbfaf7; stroke-width: 1.5; }
+.genesis-point { fill: #7b6b93; stroke: #fbfaf7; stroke-width: 1.5; }
+.luke-point { fill: #7b6b93; stroke: #fbfaf7; stroke-width: 1.5; }
+.text-start { text-anchor: start; }
+.text-mid { text-anchor: middle; }
+.text-end { text-anchor: end; }
+</style>
+<text class="title" x="48.0" y="40.0">SAMSON + SAMUEL</text>
+<text class="subtitle" x="48.0" y="65.0">Approximate chronology: two births during Eli’s later years</text>
+<line class="axis" x1="70.0" y1="340" x2="1040.0" y2="340"/>
+<line class="tick" x1="70.0" y1="340" x2="70.0" y2="333"/>
+<text class="tick-label" x="70.0" y="326.0">-20</text>
+<line class="tick" x1="231.7" y1="340" x2="231.7" y2="333"/>
+<text class="tick-label" x="231.7" y="326.0">-10</text>
+<line class="tick" x1="393.3" y1="340" x2="393.3" y2="333"/>
+<text class="tick-label" x="393.3" y="326.0">0</text>
+<line class="tick" x1="555.0" y1="340" x2="555.0" y2="333"/>
+<text class="tick-label" x="555.0" y="326.0">10</text>
+<line class="tick" x1="716.7" y1="340" x2="716.7" y2="333"/>
+<text class="tick-label" x="716.7" y="326.0">20</text>
+<line class="tick" x1="878.3" y1="340" x2="878.3" y2="333"/>
+<text class="tick-label" x="878.3" y="326.0">30</text>
+<line class="tick" x1="1040.0" y1="340" x2="1040.0" y2="333"/>
+<text class="tick-label" x="1040.0" y="326.0">40</text>
+<path class="arc-eli" data-leader="eli" data-start-year="-20" data-end-year="20" data-start-y="340" data-peak-y="185" data-end-y="340" d="M70.0,340.0 C238.1,185.0 548.5,185.0 716.7,340.0"/>
+<path class="arc-samson" data-leader="samson" data-start-year="1" data-end-year="39" data-start-y="340" data-peak-y="105" data-end-y="340" d="M409.5,340.0 C569.2,105.0 864.1,105.0 1023.8,340.0"/>
+<path class="arc-samuel-tl" data-leader="samuel" data-start-year="1" data-end-year="40" data-start-y="340" data-peak-y="172" data-end-y="172" d="M409.5,340.0 C573.4,340.0 876.1,172.0 1040.0,172.0"/>
+<text class="book text-start" x="48.0" y="96.0">ELI: 40 YEARS</text>
+<text class="book text-start" x="48.0" y="112.0">PHILISTINE OPPRESSION: 40 YEARS</text>
+<text class="role text-start" x="640.0" y="92.0">NAZIRITE JUDGE</text>
+<text class="label text-start" x="640.0" y="108.0">Samson · birth to death</text>
+<text class="role text-end" x="1035.0" y="130.0">PROPHET</text>
+<text class="label text-end" x="1035.0" y="146.0">Samuel · birth to Ebenezer</text>
+<text class="role text-start" x="80.0" y="168.0">PRIEST + JUDGE</text>
+<text class="label text-start" x="80.0" y="184.0">Eli · 40 years as judge</text>
+<g data-event="births" data-year="1"><circle class="event-point" cx="409.5" cy="340" r="5"/><line class="tick" x1="409.5" y1="346" x2="409.5" y2="357"/><text class="label text-end" x="396.0" y="366.0">Births near the same year</text><text class="label text-end" x="396.0" y="382.0">Samson + Samuel</text><text class="label text-end" x="396.0" y="398.0">Barren mothers</text><text class="role text-end" x="396.0" y="414.0">Nazirite parallels</text></g>
+<g data-event="aphek" data-year="20"><circle class="event-point" cx="716.7" cy="340" r="5"/><line class="tick" x1="716.7" y1="346" x2="716.7" y2="357"/><text class="label text-end" x="700.0" y="366.0">Aphek</text><text class="label text-end" x="700.0" y="382.0">Ark captured</text><text class="label text-end" x="700.0" y="398.0">Eli dies</text></g>
+<g data-event="dagon-temple" data-year="39"><circle class="event-point" cx="1023.8" cy="340" r="5"/><line class="tick" x1="1023.8" y1="346" x2="1023.8" y2="357"/><text class="label text-end" x="1008.0" y="366.0">Dagon’s temple destroyed</text><text class="ref text-end" x="1008.0" y="382.0">year 39</text></g>
+<g data-event="ebenezer" data-year="40"><circle class="event-point" cx="1040.0" cy="340" r="5"/><line class="tick" x1="1040.0" y1="346" x2="1040.0" y2="411"/><text class="label text-end" x="1040.0" y="420.0">Ebenezer</text><text class="label text-end" x="1040.0" y="436.0">Mizpah renewal</text><text class="label text-end" x="1040.0" y="452.0">Samuel begins judging</text><text class="label text-end" x="1040.0" y="468.0">Oppression ends</text></g>
+<text class="label text-start" x="70.0" y="452.0">0 = oppression begins</text>
+<text class="ref text-start" x="70.0" y="468.0">Years relative to Philistine oppression</text>
+<text class="footer" x="48.0" y="486.0">Chronology: Peter J. Leithart, A Son to Me, pp. 32–35</text>
+</svg>

@@ -1,0 +1,4 @@
+- **Height:** Saul stands head and shoulders taller than the people (1 Sam 9:2; 10:23). He is still shorter than Goliath (1 Sam 17:4). The figures are plain shadows, not to scale.
+- **Benjamin:** Saul is a Benjamite from Gibeah. Judges 19–21 move to the Eli, Samson, Saul timeline as a discussion point (Judg 20:47; 1 Sam 10:26).
+- **Pharaoh and Moses:** Pharaoh is seen as a god or a son of a god, like the Nephilim and giants (Gen 6:4; Exod 5–14). Moses vs Saul and David: God sends a rescuer, but people choose a king.
+- **Choice:** The people choose by height and looks. God chooses by the heart (1 Sam 9:2; 16:7).

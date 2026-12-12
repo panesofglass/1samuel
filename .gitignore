@@ -1,0 +1,19 @@
+# Build output
+deck/slides.html
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local publish scratch
+.gh-pages-build/
+
+# Agent session state
+.agentjournal/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
