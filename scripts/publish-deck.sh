@@ -15,11 +15,13 @@ rm -rf "$site"
 mkdir -p "$site"
 cd "$root/deck"
 cp slides.html deck.css "$site"/
+cp slides.html "$site/index.html"
 cp -r vendor figures "$site"/
 cp .nojekyll "$site"/
 find "$site/figures" -type f ! -name '*.svg' ! -name '*.jpg' ! -name '*.png' -delete
 
 test -f "$site/slides.html"
+test -f "$site/index.html"
 test -f "$site/vendor/reveal/reveal.js"
 
 echo "==> Commit orphan branch"

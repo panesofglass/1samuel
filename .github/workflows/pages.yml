@@ -41,7 +41,9 @@ jobs:
       - name: Stage site
         run: |
           mkdir -p _site
-          cp deck/slides.html deck/deck.css _site/
+          cp deck/slides.html _site/
+          cp deck/slides.html _site/index.html
+          cp deck/deck.css _site/
           cp -r deck/vendor deck/figures _site/
           cp deck/.nojekyll _site/
           find _site/figures -type f ! -name '*.svg' ! -name '*.jpg' ! -name '*.png' -delete
