@@ -423,13 +423,14 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 - Flip: the message goes out from Jerusalem and spreads the kingdom (Acts 1:8).
 - Creation is set free from decay (Rom 8:19–23). God reconciles all things (Col 1:20).
 
-## Slide 10: Application
+## Slide 10: Conclusion
 
 **Highlights**
 
-- The patterns repeat in 1 Samuel: barren mother, called intercessor, prophet line, exile.
-- In Jesus, the patterns are fulfilled.
-- Hannah's song finds its fulfilment in Mary's song (1 Sam 2:1–10; Luke 1:46–55).
+- Reuse of story arc is intentional and full of meaning.
+- Each iteration adds a new element.
+- All the elements clearly reveal that Jesus is the Son, Prophet, House, King.
+- Hannah's song for a King finds its fulfilment in Mary's song and son (1 Sam 2:1–10; Luke 1:46–55).
 
 **Speaker Notes**
 
