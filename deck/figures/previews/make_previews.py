@@ -270,7 +270,7 @@ def continuous_samuel_kings():
 
 EXODUS_JUDGES = [
     ("PROPHET", ["Moses", "born"], "Exod 1–2"),
-    ("", ["Exodus", "from Egypt"], "Exod 3–14"),
+    ("", ["Moses", "given to Pharaoh"], "Exod 2"),
     ("COVENANT", ["Covenant at Sinai", "God binds Israel"], "Exod 19–24"),
     ("", ["Forty years", "in wilderness"], "Num 14; 33"),
     ("PRIEST + HOUSE", ["Tabernacle + priesthood", "God with his people"], "Exod 25–40; Lev 9"),
@@ -282,7 +282,7 @@ EXODUS_JUDGES = [
 
 GENESIS = [
     ("HOUSE", ["Sarah + Isaac", "A promised son"], "Gen 17–21"),
-    ("", ["Jacob + Esau", "Two sons contend"], "Gen 25–27"),
+    ("", ["Isaac", "given on Moriah"], "Gen 22"),
     ("ROYAL LINE", ["Jacob chosen", "The younger son"], "Gen 28–31"),
     ("", ["Rachel + Leah", "Family conflict"], "Gen 29–31"),
     ("COVENANT", ["Jacob becomes Israel", "A family becomes a nation"], "Gen 32–35"),
@@ -294,7 +294,7 @@ GENESIS = [
 
 SAMUEL_KINGS = [
     ("PROPHET + PRIEST", ["Samuel", "born and called"], "1 Sam 1–3"),
-    ("", ["Saul", "rises"], "1 Sam 8–12"),
+    ("", ["Samuel", "given to Eli"], "1 Sam 2–3"),
     ("KING", ["David", "chosen"], "1 Sam 16"),
     ("", ["David", "made king"], "2 Sam 5–9"),
     ("KING + HOUSE", ["David’s house", "Solomon’s temple"], "2 Sam 7; 1 Kgs 5–8"),
@@ -305,7 +305,7 @@ SAMUEL_KINGS = [
 ]
 
 
-def stacked_layer(title, title_y, base, height, kind, beats, birth_labels=False):
+def stacked_layer(title, title_y, base, height, kind, beats):
     assert len(beats) == 9 and title_y < base - height
     parts = [
         text(48, title_y, title, "book"),
@@ -313,7 +313,7 @@ def stacked_layer(title, title_y, base, height, kind, beats, birth_labels=False)
     ]
     for i, (role, lines, ref) in enumerate(beats):
         x, y = arc_point(i, len(beats), base, height)
-        labeled = i % 2 == 0 or (birth_labels and i == 1)
+        labeled = i % 2 == 0 or i == 1
         parts.append(f'<circle class="{kind}-point" cx="{x:.1f}" cy="{y:.1f}" r="10"/>')
         parts.append(text(x, y, ["A", "B", "C", "D", "E", "D′", "C′", "B′", "A′"][i], "letter"))
         if labeled:
@@ -380,8 +380,8 @@ def samuel_luke_acts():
         text(48, 30, "1 & 2 SAMUEL → LUKE + ACTS", "title"),
         text(48, 51, "The promised king is crowned on a cross; exile becomes restoration", "subtitle"),
     ]
-    parts.extend(stacked_layer("1 & 2 SAMUEL", 75, 180, 90, "samuel", SAMUEL_FOR_LUKE, birth_labels=True))
-    parts.extend(stacked_layer("LUKE + ACTS", 270, 405, 90, "luke", LUKE_ACTS, birth_labels=True))
+    parts.extend(stacked_layer("1 & 2 SAMUEL", 75, 180, 90, "samuel", SAMUEL_FOR_LUKE))
+    parts.extend(stacked_layer("LUKE + ACTS", 270, 405, 90, "luke", LUKE_ACTS))
     return document(
         "First and Second Samuel compared with Luke and Acts",
         "Two matching arches align Hannah and Mary, Saul's death and Jesus' cross, and David's house with restored creation.",
@@ -394,9 +394,9 @@ def samuel_kings_luke_acts():
         text(48, 30, "1 & 2 SAMUEL → 1 & 2 KINGS → LUKE + ACTS", "title"),
         text(48, 51, "The exile in Kings becomes the path the gospel takes out from Jerusalem", "subtitle"),
     ]
-    parts.extend(stacked_layer("1 & 2 SAMUEL", 67, 135, 60, "samuel", SAMUEL_FOR_LUKE, birth_labels=True))
+    parts.extend(stacked_layer("1 & 2 SAMUEL", 67, 135, 60, "samuel", SAMUEL_FOR_LUKE))
     parts.extend(stacked_layer("1 & 2 KINGS", 207, 280, 60, "samuel", SAMUEL_KINGS))
-    parts.extend(stacked_layer("LUKE + ACTS", 352, 425, 60, "luke", LUKE_ACTS, birth_labels=True))
+    parts.extend(stacked_layer("LUKE + ACTS", 352, 425, 60, "luke", LUKE_ACTS))
     return document(
         "First and Second Samuel, Kings, and Luke with Acts",
         "Three matching arches: Samuel, then Kings with its exile, then Luke-Acts, where the gospel goes out from exile.",
