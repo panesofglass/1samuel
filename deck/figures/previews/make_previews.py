@@ -171,7 +171,8 @@ SAMUEL_LABELS = {
     0: ["Samuel’s birth", "1 Sam 1–2"],
     2: ["Ark lost", "and returned", "1 Sam 4–7"],
     3: ["Kingdom", "established", "1 Sam 8–12"],
- 4: ["Prophets vs", "kings", "1 Sam 13–15"],
+    4: ["Prophets vs", "kings", "1 Sam 13–15"],
+    5: ["David in", "Saul’s house", "1 Sam 16–20"],
     6: ["Saul vs", "David", "1 Sam 21–27"],
     7: ["Saul’s death", "house falls", "1 Sam 28–2 Sam 1"],
     10: ["Prophets vs", "kings", "2 Sam 11–12"],
@@ -189,15 +190,15 @@ def samuel_with_kings():
         x, y = arc_point(i, len(SAMUEL), 185, 120)
         parts.append(f"<g>{point(x, y, letter, 'samuel', 13)}</g>")
         if i in SAMUEL_LABELS:
-            # C shifts left to clear D’s ref; E and E’ shift right to clear D and the TEMPLE callout.
-            shifts = {2: -14, 4: 12, 10: 15}
+            # C shifts left to clear D’s ref; E’ shifts right to clear the PROMISE callout.
+            shifts = {2: -14, 10: 15}
             parts.append(stacked_text(x + shifts.get(i, 0), y + 28, SAMUEL_LABELS[i]))
         if i == 1:
             x, y = arc_point(i, len(SAMUEL), 185, 120)
             parts.append(callout(x, y, "TABERNACLE", ["at Shiloh"], "1 Sam 1:3, 24; 3:3", offset=-50))
         if i == 9:
             x, y = arc_point(i, len(SAMUEL), 185, 120)
-            parts.append(callout(x, y, "TEMPLE", ["A house for God"], "2 Sam 7:1–13", offset=30))
+            parts.append(callout(x, y, "PROMISE", ["House promised"], "2 Sam 7", offset=30))
     parts.extend([
         '<line x1="48" y1="238" x2="1052" y2="238" stroke="#e2ded4"/>',
         text(48, 264, "1 & 2 KINGS", "title"),
