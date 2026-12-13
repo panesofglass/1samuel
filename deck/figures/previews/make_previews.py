@@ -307,8 +307,9 @@ def genesis_stacked():
         text(48, 51, "The family story becomes the national story", "subtitle"),
     ]
     parts.extend(stacked_layer("GENESIS 12–50", 67, 135, 60, "genesis", GENESIS, fill=True))
-    parts.extend(stacked_layer("EXODUS – JUDGES", 207, 280, 60, "exodus", EXODUS_JUDGES, fill=True))
-    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 352, 425, 60, "samuel", SAMUEL_KINGS, fill=True))
+    # Band titles clear the A-beat ref of the band above.
+    parts.extend(stacked_layer("EXODUS – JUDGES", 218, 280, 60, "exodus", EXODUS_JUDGES, fill=True))
+    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 364, 425, 60, "samuel", SAMUEL_KINGS, fill=True))
     return document(
         "Genesis stacked above Exodus through Judges and Samuel through Kings",
         "Three matching arches move from the promised family to God's presence and then to exile.",
@@ -346,8 +347,8 @@ def samuel_luke_acts():
         text(48, 30, "1 & 2 SAMUEL → LUKE + ACTS", "title"),
         text(48, 51, "The promised king is crowned on a cross; exile becomes restoration", "subtitle"),
     ]
-    parts.extend(stacked_layer("1 & 2 SAMUEL", 75, 180, 90, "samuel", SAMUEL_FOR_LUKE))
-    parts.extend(stacked_layer("LUKE + ACTS", 270, 405, 90, "luke", LUKE_ACTS))
+    parts.extend(stacked_layer("1 & 2 SAMUEL", 75, 180, 90, "samuel", SAMUEL_FOR_LUKE, fill=True))
+    parts.extend(stacked_layer("LUKE + ACTS", 270, 405, 90, "luke", LUKE_ACTS, fill=True))
     return document(
         "First and Second Samuel compared with Luke and Acts",
         "Two matching arches align Hannah and Mary, Saul's death and Jesus' cross, and David's house with restored creation.",
