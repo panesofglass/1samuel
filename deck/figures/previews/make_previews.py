@@ -53,11 +53,11 @@ STYLE = """
 SAMUEL = [
     ("A", ["Samuel’s", "birth"], "1 Sam 1–2"),
     ("B", ["Eli’s house", "corrupt"], "2:12–3:21"),
-    ("C", ["Ark exiled", "and returned"], "4:1–7:17"),
-    ("D", ["Saul’s", "rise"], "8:1–12:25"),
+    ("C", ["Ark lost", "and returned"], "1 Sam 4–7"),
+    ("D", ["Kingdom", "established"], "1 Sam 8–12"),
     ("E", ["Saul’s", "fall"], "13:1–15:33"),
     ("F", ["David in", "Saul’s house"], "15:34–20:42"),
-    ("G", ["Saul versus", "David"], "21:1–27:12"),
+    ("G", ["Saul vs", "David"], "1 Sam 21–27"),
     ("H", ["Saul’s", "death", "house falls"], "1 Sam 28–2 Sam 1"),
     ("G′", ["Two houses", "conflict"], "2:1–4:12"),
     ("F′", ["David", "as king"], "5:1–9:13"),
@@ -169,8 +169,9 @@ def samuel_alone():
 
 SAMUEL_LABELS = {
     0: ["Samuel’s birth", "1 Sam 1–2"],
-    4: ["Kingdom", "lost", "1 Sam 13–15"],
-    5: ["Saul vs", "David", "1 Sam 18–20"],
+    2: ["Ark lost", "and returned", "1 Sam 4–7"],
+    3: ["Kingdom", "established", "1 Sam 8–12"],
+    6: ["Saul vs", "David", "1 Sam 21–27"],
     7: ["Saul’s death", "house falls", "1 Sam 28–2 Sam 1"],
     10: ["Prophets vs", "kings", "2 Sam 11–12"],
     12: ["Kingdom", "restored", "2 Sam 15–19"],
@@ -187,8 +188,8 @@ def samuel_with_kings():
         x, y = arc_point(i, len(SAMUEL), 185, 120)
         parts.append(f"<g>{point(x, y, letter, 'samuel', 13)}</g>")
         if i in SAMUEL_LABELS:
-            # E’ starts under the TEMPLE callout, so its block shifts right to clear it.
-            x_text = x + 15 if i == 10 else x
+            # E’ shifts right to clear the TEMPLE callout; C shifts left to clear D’s ref.
+            x_text = x + 15 if i == 10 else (x - 14 if i == 2 else x)
             parts.append(stacked_text(x_text, y + 28, SAMUEL_LABELS[i]))
         if i == 1:
             x, y = arc_point(i, len(SAMUEL), 185, 120)
