@@ -1,4 +1,4 @@
-# 1 Samuel: A Prophetic History of the House
+# Samuel: A Prophetic History of the House
 
 **Figure** figures/11-12-Samuel-FNL.jpg | The two books of Samuel at a glance. Art: BibleProject.
 

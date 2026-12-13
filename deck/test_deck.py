@@ -7,7 +7,7 @@ import build_deck
 
 
 ROOT = pathlib.Path(__file__).parent
-SOURCE = ROOT / "1 Samuel.md"
+SOURCE = ROOT / "Samuel.md"
 
 
 class DeckTests(unittest.TestCase):
@@ -21,7 +21,10 @@ class DeckTests(unittest.TestCase):
     def test_twelve_slides_nine_visual_summary_and_application(self):
         self.assertEqual(12, len(self.visible))
         self.assertEqual(9, len(self.visual))
-        self.assertEqual(["King", "Priest", "House", "Exodus/Exile"], [d["title"].replace("Dive: ", "") for d in self.visible[-2]["dives"]])
+        self.assertEqual(
+            ["King", "Priest", "House", "Exodus/Exile"],
+            [d["title"].replace("Dive: ", "") for d in self.visible[-2]["dives"]],
+        )
         self.assertTrue(build_deck.first_figure(self.lines))
         for slide in self.visual:
             with self.subTest(slide=slide["title"]):
@@ -55,7 +58,9 @@ class DeckTests(unittest.TestCase):
 
     def test_built_html_has_local_assets_and_notes(self):
         html = (ROOT / "slides.html").read_text(encoding="utf-8")
-        self.assertGreaterEqual(len(re.findall(r"<section(?: class=|>)", html)), len(self.visible))
+        self.assertGreaterEqual(
+            len(re.findall(r"<section(?: class=|>)", html)), len(self.visible)
+        )
         self.assertGreaterEqual(html.count('<aside class="notes">'), len(self.visible))
         self.assertNotIn("http://", html)
         self.assertNotIn("https://", html)

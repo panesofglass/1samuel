@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the reveal.js deck (slides.html) from '1 Samuel.txt'.
+"""Build the reveal.js deck (slides.html) from 'Samuel.md'.
 
 Source format, per slide:
 
@@ -27,13 +27,15 @@ import html
 import pathlib
 import re
 
-SRC = pathlib.Path(__file__).with_name("1 Samuel.md")
+SRC = pathlib.Path(__file__).with_name("Samuel.md")
 OUT = pathlib.Path(__file__).with_name("slides.html")
 
 HEADING = re.compile(r"^## (.+)$")
 DIVE = re.compile(r"^### Dive: (.+)$")
 QUESTIONS = re.compile(r"^### Questions: (.+)$")
-MARKER = re.compile(r"^\*\*(Highlights|Speaker Notes|Key Point|Detail|Transition)\*\*\s*(.*)$")
+MARKER = re.compile(
+    r"^\*\*(Highlights|Speaker Notes|Key Point|Detail|Transition)\*\*\s*(.*)$"
+)
 SLIDE_NUM = re.compile(r"^Slide \d+:\s*")
 FIGURE = re.compile(r"^\*\*Figure\*\*\s*(.+)$")
 
@@ -42,9 +44,15 @@ NOTE_ORDER = (("Key Point", "key"), ("Detail", "detail"), ("Transition", "transi
 
 
 def blank_section(title, appendix=False):
-    return {"title": title, "appendix": appendix, "highlights": [],
-            "notes": {"key": [], "detail": [], "transition": [], "flat": []},
-            "questions": None, "dives": [], "figure": None}
+    return {
+        "title": title,
+        "appendix": appendix,
+        "highlights": [],
+        "notes": {"key": [], "detail": [], "transition": [], "flat": []},
+        "questions": None,
+        "dives": [],
+        "figure": None,
+    }
 
 
 def parse(lines):
@@ -137,8 +145,11 @@ def render_blocks(items):
     out = []
     for kind, group in group_items(items):
         if kind == "list":
-            out.append("<ul>" + "".join(
-                f"<li>{html.escape(item[2:])}</li>" for item in group) + "</ul>")
+            out.append(
+                "<ul>"
+                + "".join(f"<li>{html.escape(item[2:])}</li>" for item in group)
+                + "</ul>"
+            )
         else:
             out.extend(f"<p>{html.escape(item)}</p>" for item in group)
     return "\n".join(out)
@@ -162,30 +173,39 @@ def render_figure(figure):
         return ""
     caption = html.escape(figure["caption"])
     label = f"<figcaption>{caption}</figcaption>" if caption else ""
-    return (f'<figure><img src="{html.escape(figure["src"])}" alt="{caption}">'
-            f'{label}</figure>')
+    return (
+        f'<figure><img src="{html.escape(figure["src"])}" alt="{caption}">'
+        f"{label}</figure>"
+    )
 
 
 def section(title, tag, highlights, note, figure=None, extra=""):
-    return (f'<section{extra}>\n<{tag}>{html.escape(title)}</{tag}>\n'
-            f'{render_blocks(highlights)}\n{render_figure(figure)}\n'
-            f'{render_notes(note)}\n</section>')
+    return (
+        f"<section{extra}>\n<{tag}>{html.escape(title)}</{tag}>\n"
+        f"{render_blocks(highlights)}\n{render_figure(figure)}\n"
+        f"{render_notes(note)}\n</section>"
+    )
 
 
 def question_section(questions):
-    return ('<section class="questions">\n'
-            f'<h3>{html.escape(questions["title"])}</h3>\n'
-            f'{render_blocks(questions["items"])}\n</section>')
+    return (
+        '<section class="questions">\n'
+        f'<h3>{html.escape(questions["title"])}</h3>\n'
+        f'{render_blocks(questions["items"])}\n</section>'
+    )
 
 
 def render_slide(slide):
     title = SLIDE_NUM.sub("", slide["title"])
-    children = [section(title, "h2", slide["highlights"], slide["notes"],
-                        slide["figure"])]
+    children = [
+        section(title, "h2", slide["highlights"], slide["notes"], slide["figure"])
+    ]
     if slide["questions"] and slide["questions"]["items"]:
         children.append(question_section(slide["questions"]))
-    children.extend(section(dive["title"], "h3", dive["highlights"], dive["notes"],
-                            dive["figure"]) for dive in slide["dives"])
+    children.extend(
+        section(dive["title"], "h3", dive["highlights"], dive["notes"], dive["figure"])
+        for dive in slide["dives"]
+    )
     if len(children) == 1:
         return children[0]
     return "<section>\n" + "\n".join(children) + "\n</section>"
@@ -195,30 +215,46 @@ def main():
     lines = SRC.read_text(encoding="utf-8").splitlines()
     first = next(i for i, line in enumerate(lines) if HEADING.match(line.strip()))
     head = [line.strip() for line in lines[:first]]
-    head = [line for line in head
-            if line and set(line) - set("-# ")
-            and not line.startswith("Slides carry highlights only")
-            and not FIGURE.match(line)]
+    head = [
+        line
+        for line in head
+        if line
+        and set(line) - set("-# ")
+        and not line.startswith("Slides carry highlights only")
+        and not FIGURE.match(line)
+    ]
     title_figure = first_figure(lines[:first])
     parsed = parse(lines)
     slides = [s for s in parsed if not s["appendix"]]
     appendix = [s for s in parsed if s["appendix"]]
 
-    title = head[0].lstrip("# ").strip() if head else "1 Samuel"
-    chunks = ['<section class="title-art"><h1>'
-              + html.escape(title) + '</h1>\n'
-              + render_figure(title_figure) + '</section>']
+    title = head[0].lstrip("# ").strip() if head else "Samuel"
+    chunks = [
+        '<section class="title-art"><h1>'
+        + html.escape(title)
+        + "</h1>\n"
+        + render_figure(title_figure)
+        + "</section>"
+    ]
     chunks.extend(render_slide(slide) for slide in slides)
-    chunks.extend(section(ap["title"], "h2", ap["highlights"], ap["notes"],
-                          ap["figure"], extra=' data-visibility="hidden"')
-                  for ap in appendix)
+    chunks.extend(
+        section(
+            ap["title"],
+            "h2",
+            ap["highlights"],
+            ap["notes"],
+            ap["figure"],
+            extra=' data-visibility="hidden"',
+        )
+        for ap in appendix
+    )
 
     doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>1 Samuel</title>
+<title>Samuel</title>
 <link rel="stylesheet" href="vendor/reveal/reveal.css">
 <link rel="stylesheet" href="vendor/reveal/theme/white.css" id="theme">
 <link rel="stylesheet" href="deck.css">
@@ -249,9 +285,11 @@ def main():
 """
     OUT.write_text(doc, encoding="utf-8")
     queries = sum(1 for s in slides if s["questions"] and s["questions"]["items"])
-    print(f"wrote {OUT.name}: {len(slides)} slides, {queries} question slides, "
-          f"{sum(len(s['dives']) for s in slides)} dives, "
-          f"{len(appendix)} hidden appendix sections")
+    print(
+        f"wrote {OUT.name}: {len(slides)} slides, {queries} question slides, "
+        f"{sum(len(s['dives']) for s in slides)} dives, "
+        f"{len(appendix)} hidden appendix sections"
+    )
 
 
 if __name__ == "__main__":
