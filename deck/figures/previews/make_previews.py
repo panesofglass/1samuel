@@ -69,13 +69,13 @@ SAMUEL = [
 ]
 
 KINGS = [
-    ("A", ["Solomon +", "temple"], "1 Kgs 1–11"),
+    ("A", ["Temple built", "Solomon"], "1 Kgs 1–11"),
     ("B", ["Kingdom", "divided"], "1 Kgs 12–16"),
-    ("C", ["Kings of", "Israel + Judah"], "1 Kgs 17–2 Kgs 11"),
+    ("C", ["Prophets vs", "kings"], "1 Kgs 17–2 Kgs 11"),
     ("D", ["Ahab’s death", "house falls"], "1 Kgs 21–22"),
-    ("C′", ["Kings of", "Israel + Judah"], "2 Kgs 8–16"),
+    ("C′", ["Prophets vs", "kings"], "2 Kgs 12–16"),
     ("B′", ["Northern", "kingdom falls"], "2 Kgs 17"),
-    ("A′", ["Judah, exile,", "temple destroyed"], "2 Kgs 18–25"),
+    ("A′", ["Temple burned", "Judah exiled"], "2 Kgs 18–25"),
 ]
 
 
