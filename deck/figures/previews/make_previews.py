@@ -169,8 +169,10 @@ def samuel_alone():
 
 SAMUEL_LABELS = {
     0: ["Samuel’s birth", "1 Sam 1–2"],
+    4: ["Kingdom", "lost", "1 Sam 13–15"],
+    5: ["Saul vs", "David", "1 Sam 18–20"],
     7: ["Saul’s death", "house falls", "1 Sam 28–2 Sam 1"],
-    14: ["The true king", "2 Sam 21–24"],
+    14: ["Temple site", "True king", "2 Sam 21–24"],
 }
 
 
