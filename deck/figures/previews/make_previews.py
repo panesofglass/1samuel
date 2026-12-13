@@ -261,7 +261,7 @@ GENESIS = [
 SAMUEL_KINGS = [
     ("PROPHET + PRIEST", ["Samuel", "born and called"], "1 Sam 1–3"),
     ("", ["Samuel", "given to Eli"], "1 Sam 2–3"),
-    ("KING", ["David", "chosen"], "1 Sam 16"),
+    ("KING", ["Samuel anoints", "David"], "1 Sam 16"),
     ("", ["Saul vs David", "the king turns"], "1 Sam 18–20"),
     ("KING + HOUSE", ["David’s house", "Solomon’s temple"], "2 Sam 7; 1 Kgs 5–8"),
     ("", ["Kingdom", "divided"], "1 Kgs 12–16"),
@@ -357,20 +357,19 @@ def samuel_luke_acts():
 
 def samuel_kings_luke_acts():
     parts = [
-        text(48, 30, "1 & 2 SAMUEL → 1 & 2 KINGS → LUKE + ACTS", "title"),
+        text(48, 30, "SAMUEL + KINGS → LUKE + ACTS", "title"),
         text(48, 51, "The exile in Kings becomes the path the gospel takes out from Jerusalem", "subtitle"),
     ]
-    parts.extend(stacked_layer("1 & 2 SAMUEL", 67, 135, 60, "samuel", SAMUEL_FOR_LUKE))
-    parts.extend(stacked_layer("1 & 2 KINGS", 207, 280, 60, "samuel", SAMUEL_KINGS))
-    parts.extend(stacked_layer("LUKE + ACTS", 352, 425, 60, "luke", LUKE_ACTS))
+    parts.extend(stacked_layer("SAMUEL + KINGS", 75, 180, 90, "samuel", SAMUEL_KINGS, fill=True))
+    parts.extend(stacked_layer("LUKE + ACTS", 270, 405, 90, "luke", LUKE_ACTS, fill=True))
     return document(
-        "First and Second Samuel, Kings, and Luke with Acts",
-        "Three matching arches: Samuel, then Kings with its exile, then Luke-Acts, where the gospel goes out from exile.",
+        "Samuel and Kings compared with Luke and Acts",
+        "Two matching arches: the whole arc from Samuel to the exile in Kings, then Luke-Acts, where the gospel goes out from exile.",
         "\n".join(parts),
     )
 
 
-SAMUEL_KINGS_LUKE_NOTES = """- **Two layers:** Luke-Acts reflects both 1 and 2 Samuel (Hannah and Mary; Saul’s death and Jesus’ cross). The Kings layer sits between them (1 Kgs 8; 2 Kgs 25).
+SAMUEL_KINGS_LUKE_NOTES = """- **One arc, four scrolls:** the band runs from Samuel’s birth to the fall of Jerusalem, so Luke-Acts answers the whole of it, not Samuel alone (Hannah and Mary; Saul’s death and Jesus’ cross; the temple built and the temple destroyed).
 - **Exile:** Kings ends in exile from the land and the temple (2 Kgs 25). Luke shows Jesus set on the way to Jerusalem (Luke 9:51).
 - **Spread:** The message goes out from Jerusalem in Acts. The exile becomes the means by which the kingdom spreads (Acts 1:8; 2:32–36).
 """

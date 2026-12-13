@@ -1,3 +1,3 @@
-- **Two layers:** Luke-Acts reflects both 1 and 2 Samuel (Hannah and Mary; Saul’s death and Jesus’ cross). The Kings layer sits between them (1 Kgs 8; 2 Kgs 25).
+- **One arc, four scrolls:** the band runs from Samuel’s birth to the fall of Jerusalem, so Luke-Acts answers the whole of it, not Samuel alone (Hannah and Mary; Saul’s death and Jesus’ cross; the temple built and the temple destroyed).
 - **Exile:** Kings ends in exile from the land and the temple (2 Kgs 25). Luke shows Jesus set on the way to Jerusalem (Luke 9:51).
 - **Spread:** The message goes out from Jerusalem in Acts. The exile becomes the means by which the kingdom spreads (Acts 1:8; 2:32–36).
