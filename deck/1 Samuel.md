@@ -38,7 +38,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Transition** Before the patterns, the question the book is answering.
 
-## Slide 2: The Question
+## Slide 2: Question: How will God overcome the failure of Judges?
 
 **Figure** figures/previews/02-opening-03-samson-samuel.svg | Eli, Samson, and Samuel on one timeline.
 
@@ -339,7 +339,35 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Transition** What teachers take away.
 
-## Slide 8: The Redemption
+## Slide 8: Question: Is God able to save?
+
+**Highlights**
+
+- Same story told again: gift, failure, exile.
+- Each telling adds something new. None of it holds.
+- Same end every time: no king, no prophet, temple destroyed.
+
+**Speaker Notes**
+
+**Key Point** Three tellings, one result. The pattern is the problem, not the period.
+
+**Detail** Judges: the land is given, then the cycles run down. It ends with no king and every man his own judge (Judg 21:25).
+
+**Detail** Samuel: a barren woman gets a son, and kingship starts. It ends with Saul dead and the ark taken.
+
+**Detail** Kings: the temple is built at the height, then burned. It ends with Judah carried off (2 Kgs 25).
+
+**Detail** Each telling adds something new. First the covenant at Sinai, then a king, then the temple.
+
+**Detail** The additions do not fix it. Better tools, same failure.
+
+**Detail** So the question is not which period, or which leader. Can God save at all?
+
+**Detail** If the story ends in exile every time, then a better king will not do.
+
+**Transition** So the answer is not a better king. It is a different one.
+
+## Slide 9: The Redemption
 
 **Figure** figures/previews/09-samuel-luke-acts.svg | Samuel and Luke-Acts.
 
@@ -360,7 +388,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Transition** Hand it to them.
 
-## Slide 9: Samuel, Kings, Luke-Acts
+## Slide 10: Samuel, Kings, Luke-Acts
 
 **Figure** figures/previews/10-samuel-kings-luke-acts.svg | Samuel, Kings, and Luke-Acts, stacked.
 
@@ -372,7 +400,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** The message goes out. The kingdom spreads.
 
-## Slide 10: The Flips
+## Slide 11: The Flips
 
 **Highlights**
 
@@ -423,7 +451,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 - Flip: the message goes out from Jerusalem and spreads the kingdom (Acts 1:8).
 - Creation is set free from decay (Rom 8:19–23). God reconciles all things (Col 1:20).
 
-## Slide 11: Conclusion
+## Slide 12: Conclusion
 
 **Highlights**
 

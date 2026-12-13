@@ -18,8 +18,8 @@ class DeckTests(unittest.TestCase):
         cls.visible = [slide for slide in cls.slides if not slide["appendix"]]
         cls.visual = [slide for slide in cls.visible if slide["figure"]]
 
-    def test_eleven_slides_nine_visual_summary_and_application(self):
-        self.assertEqual(11, len(self.visible))
+    def test_twelve_slides_nine_visual_summary_and_application(self):
+        self.assertEqual(12, len(self.visible))
         self.assertEqual(9, len(self.visual))
         self.assertEqual(["King", "Priest", "House", "Exodus/Exile"], [d["title"].replace("Dive: ", "") for d in self.visible[-2]["dives"]])
         self.assertTrue(build_deck.first_figure(self.lines))
