@@ -217,50 +217,16 @@ def samuel_with_kings():
 
 def continuous_samuel_kings():
     base, height = 330, 140
-    peak = base - height
-    left_callouts = {
-        0: ("PROPHET + PRIEST", ["Samuel"], "1 Sam 1–3", 24),
-        3: ("KING", ["Saul rises"], "1 Sam 8–12", 24),
-        7: ("", ["Saul’s death"], "1 Sam 28–2 Sam 1", 25),
-        9: ("KING", ["David made king"], "2 Sam 5–9", 65),
-    }
-    right_callouts = {
-        1: ("HOUSE", ["Kingdom divided"], "1 Kgs 12–16", 24),
-        3: ("PROPHET", ["Elijah + Elisha"], "1 Kgs 17–2 Kgs 7", 24),
-        5: ("", ["Israel exiled"], "2 Kgs 17", 24),
-        6: ("HOUSE", ["Judah exiled", "Temple destroyed"], "2 Kgs 18–25", 24),
-    }
     parts = [
         text(48, 38, "1 & 2 SAMUEL + 1 & 2 KINGS", "title"),
         text(48, 63, "One continuous chiasm: the house established, then the house exiled", "subtitle"),
         text(65, 94, "1 & 2 SAMUEL", "label"),
         text(1035, 94, "1 & 2 KINGS", "label"),
-        f'<path class="samuel" d="{arc_path(base, height)}"/>',
     ]
-    for i, (letter, lines, ref) in enumerate(SAMUEL[:-1]):
-        t = 0.5 * i / (len(SAMUEL) - 1)
-        x = 65 + 970 * t
-        y = base - height * 4 * t * (1 - t)
-        parts.append(f"<g>{point(x, y, letter, 'samuel', 10)}</g>")
-        if i in left_callouts:
-            parts.append(callout(x, y, *left_callouts[i]))
-    for i, (letter, lines, ref) in enumerate(KINGS[1:], start=1):
-        t = 0.5 + 0.5 * i / (len(KINGS) - 1)
-        x = 65 + 970 * t
-        y = base - height * 4 * t * (1 - t)
-        parts.append(f"<g>{point(x, y, letter, 'kings', 11)}</g>")
-        if i in right_callouts:
-            label_x = min(x, 1010)
-            parts.append(callout(label_x, y, *right_callouts[i]))
-    parts.extend([
-        f'<circle class="samuel-point" cx="550" cy="{peak}" r="25"/>',
-        text(550, peak, "A′ + A", "letter"),
-        text(550, 108, "KING + HOUSE", "role"),
-        text(550, 123, "David’s house", "label"),
-        text(550, 138, "Solomon’s temple", "label"),
-        text(550, 153, "2 Sam 7 + 1 Kgs 5–8", "ref"),
-        text(48, 482, "The whole moves from oppression to establishment, then from the temple to exile", "footer"),
-    ])
+    # Slide 5 is the same nine-beat arc as slides 6 and 7, so it reads the
+    # shared table instead of carrying its own copy of the labels.
+    parts.extend(stacked_layer("", 0, base, height, "samuel", SAMUEL_KINGS, fill=True))
+    parts.append(text(48, 482, "The whole moves from oppression to establishment, then from the temple to exile", "footer"))
     return document(
         "Samuel and Kings as one continuous chiasm",
         "Samuel rises from oppression to David's house and Solomon's temple, then Kings descends to exile.",
@@ -306,11 +272,11 @@ SAMUEL_KINGS = [
 
 
 def stacked_layer(title, title_y, base, height, kind, beats, fill=False):
-    assert len(beats) == 9 and title_y < base - height
-    parts = [
-        text(48, title_y, title, "book"),
-        f'<path class="{kind}" d="{arc_path(base, height)}"/>',
-    ]
+    assert len(beats) == 9 and (not title or title_y < base - height)
+    parts = []
+    if title:
+        parts.append(text(48, title_y, title, "book"))
+    parts.append(f'<path class="{kind}" d="{arc_path(base, height)}"/>')
     for i, (role, lines, ref) in enumerate(beats):
         x, y = arc_point(i, len(beats), base, height)
         labeled = i % 2 == 0 or i == 1 or fill

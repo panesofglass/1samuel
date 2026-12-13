@@ -18,8 +18,10 @@ class ContinuousPreviewTests(unittest.TestCase):
     def test_flattened_shape_is_unchanged(self):
         arc = self.root.find("s:path[@class='samuel']", NS)
         self.assertEqual("M65,330 Q550,50 1035,330", arc.attrib["d"])
-        peak = self.root.find("s:circle[@cx='550']", NS)
-        self.assertEqual("190", peak.attrib["cy"])
+        points = self.root.findall("s:circle[@class='samuel-point']", NS)
+        self.assertEqual(9, len(points))
+        peak = points[4]
+        self.assertEqual(("550.0", "190.0"), (peak.attrib["cx"], peak.attrib["cy"]))
 
     def test_office_and_house_labels_are_visible(self):
         for label in ("PROPHET + PRIEST", "KING", "HOUSE", "PROPHET"):
@@ -27,7 +29,7 @@ class ContinuousPreviewTests(unittest.TestCase):
                 self.assertIn(label, self.labels)
 
     def test_more_key_points_are_labeled(self):
-        for label in ("Samuel", "Saul rises", "Saul’s death", "David made king",
+        for label in ("Samuel", "given to Eli", "David", "Saul vs David",
                       "Solomon’s temple", "Elijah + Elisha", "Temple destroyed"):
             with self.subTest(label=label):
                 self.assertIn(label, self.labels)
@@ -117,7 +119,7 @@ class AllPreviewLetterTests(unittest.TestCase):
         expected = {
             "04-1-samuel.svg": samuel,
             "05-samuel-inverted.svg": samuel + kings,
-            "06-samuel-kings-continuous.svg": samuel[:-1] + kings[1:] + ["A′ + A"],
+            "06-samuel-kings-continuous.svg": nine,
             "07-exodus-judges-stacked.svg": nine * 2,
             "08-genesis-stacked.svg": nine * 3,
             "09-samuel-luke-acts.svg": nine * 2,
