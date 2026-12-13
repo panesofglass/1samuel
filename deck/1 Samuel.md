@@ -320,21 +320,9 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Speaker Notes**
 
-**Key Point** Three tellings, one result. The pattern is the problem, not the period.
+**Key Point** Three tellings, one result.
 
-**Detail** Judges: the land is given, then the cycles run down. It ends with no king and every man his own judge (Judg 21:25).
-
-**Detail** Samuel: a barren woman gets a son, and kingship starts. It ends with Saul dead and the ark taken.
-
-**Detail** Kings: the temple is built at the height, then burned. It ends with Judah carried off (2 Kgs 25).
-
-**Detail** Each telling adds something new. First the covenant at Sinai, then a king, then the temple.
-
-**Detail** The additions do not fix it. Better tools, same failure.
-
-**Detail** So the question is not which period, or which leader. Can God save at all?
-
-**Detail** If the story ends in exile every time, then a better king will not do.
+**Detail** New gift, new failure, same exile (Judg 21:25; 2 Kgs 25).
 
 **Transition** So the answer is not a better king. It is a different one.
 
