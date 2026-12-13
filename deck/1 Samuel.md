@@ -28,8 +28,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** Say it that way. Or the room hears "these events did not happen."
 
-
-
 **Detail** Three cycles: Samuel (1–7), Saul (8–15), Saul and David (16–31).
 
 **Detail** First book of the Former Prophets. Align with Joshua, Judges, 2 Samuel–2 Kings.
@@ -58,12 +56,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** First king from the tribe nearly destroyed. David's line through a Moabite widow.
 
-
-
-
-
 **Detail** 1 Samuel starts in that gap, and a Benjamite becomes king.
-
 
 **Detail** Reversal drives it. Bows broken. Stumbling made strong. Barren bears seven. Full hire out for bread.
 
@@ -83,8 +76,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** The proud are brought down. The weak are lifted (2:4–8).
 
-
-
 **Detail** One speech: house, line, exodus.
 
 **Detail** Watch the words. "House of Pharaoh" (2:27) brings Egypt in.
@@ -102,9 +93,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 **Detail** Every pattern in this talk is in the room by chapter 2.
 
 **Detail** Unnamed man of God: the old house is finished.
-
-
-
 
 **Transition** And before the book has a king, it has a song.
 
@@ -154,8 +142,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** Cycle one ends with the old house falling. Cycle two ends with the king disqualified.
 
-
-
 **Detail** The cycles are a reading tool, not a preaching outline.
 
 **Detail** Each cycle ends in a question the next answers. Keeps attention on the argument, not the moral.
@@ -188,12 +174,9 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** This book gives the loss, not the purchase.
 
-
 **Detail** The temple: his name, not his containment (2 Sam 7:5–7; 1 Kgs 8:27).
 
 **Detail** Old house falls: ark captured, Ichabod (4:21–22), Dagon (5:1–5), Nob (22:18–19).
-
-
 
 **Detail** The thread in texts, without the lecture.
 
@@ -202,7 +185,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 **Detail** Exodus 25–40: the tent built to the pattern.
 
 **Detail** 1 Sam 1:9; 3:3: the house at Shiloh, where the lamp is going out.
-
 
 **Detail** 2 Sam 7:5–7: God asks who will build him a house.
 
@@ -230,7 +212,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** Argument from shape. Stronger than a pedigree.
 
-
 **Detail** Joshua comes from Joseph through Ephraim. David comes from Judah.
 
 **Detail** Saul comes from Benjamin, a jolt after Judges 19–21.
@@ -250,8 +231,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 **Detail** 1 Sam 9:1: Saul, "a man of wealth," from Benjamin.
 
 **Detail** 1 Sam 16:1–13: David brought in from the sheep, the youngest son.
-
-
 
 **Transition** The genealogies themselves are arguments.
 
@@ -275,10 +254,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** The Gospel reads 1 Samuel and Exodus together.
 
-
-
-
-
 **Detail** Height is not incidental. It names the kind of king Saul is.
 
 **Detail** Saul: head and shoulders above. The spies used the same word of the Nephilim (Num 13:33).
@@ -292,10 +267,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 **Detail** Saul ends more Pharaoh than David. Proof: Nob, a priestly city slaughtered (22:18–19).
 
 **Detail** God acts toward the small, the overlooked, the weak.
-
-
-
-
 
 **Detail** The king question is the Adam question and the priest question at once.
 
@@ -381,9 +352,6 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** In the New Testament, show the texts, not just the resemblance.
 
-
-
-
 **Detail** Read 1 Samuel as a prophetic history: shaped, evaluated, aimed.
 
 **Transition** Hand it to them.
@@ -400,7 +368,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** The message goes out. The kingdom spreads.
 
-## Slide 11: The Flips
+## Slide 11: "Upside Down Kingdom"
 
 **Highlights**
 
@@ -432,7 +400,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 - Old pattern: God says he will raise up a faithful priest, and Eli's house falls (1 Sam 2:27–36). Nob is slaughtered (22:18–19).
 - Flip: atonement comes through a transformed, resurrected high priest.
-- L. Michael Morales, *Who Shall Ascend the Mountain of the Lord?*, aligns Jesus' death, resurrection, and ascension with the Day of Atonement (Lev 16; Heb 9:11–12, 24).
+- L. Michael Morales, _Who Shall Ascend the Mountain of the Lord?_, aligns Jesus' death, resurrection, and ascension with the Day of Atonement (Lev 16; Heb 9:11–12, 24).
 
 ### Dive: House
 
