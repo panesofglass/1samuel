@@ -344,10 +344,10 @@ LUKE_ACTS = [
 
 def samuel_luke_acts():
     parts = [
-        text(48, 30, "1 & 2 SAMUEL → LUKE + ACTS", "title"),
+        text(48, 30, "SAMUEL → LUKE + ACTS", "title"),
         text(48, 51, "The promised king is crowned on a cross; exile becomes restoration", "subtitle"),
     ]
-    parts.extend(stacked_layer("1 & 2 SAMUEL", 75, 180, 90, "samuel", SAMUEL_FOR_LUKE, fill=True))
+    parts.extend(stacked_layer("SAMUEL", 75, 180, 90, "samuel", SAMUEL_FOR_LUKE, fill=True))
     parts.extend(stacked_layer("LUKE + ACTS", 270, 405, 90, "luke", LUKE_ACTS, fill=True))
     return document(
         "First and Second Samuel compared with Luke and Acts",
