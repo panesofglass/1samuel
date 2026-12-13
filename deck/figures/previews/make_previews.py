@@ -172,6 +172,8 @@ SAMUEL_LABELS = {
     4: ["Kingdom", "lost", "1 Sam 13–15"],
     5: ["Saul vs", "David", "1 Sam 18–20"],
     7: ["Saul’s death", "house falls", "1 Sam 28–2 Sam 1"],
+    10: ["Prophets vs", "kings", "2 Sam 11–12"],
+    12: ["Kingdom", "restored", "2 Sam 15–19"],
     14: ["Temple site", "True king", "2 Sam 21–24"],
 }
 
@@ -185,7 +187,9 @@ def samuel_with_kings():
         x, y = arc_point(i, len(SAMUEL), 185, 120)
         parts.append(f"<g>{point(x, y, letter, 'samuel', 13)}</g>")
         if i in SAMUEL_LABELS:
-            parts.append(stacked_text(x, y + 28, SAMUEL_LABELS[i]))
+            # E’ starts under the TEMPLE callout, so its block shifts right to clear it.
+            x_text = x + 15 if i == 10 else x
+            parts.append(stacked_text(x_text, y + 28, SAMUEL_LABELS[i]))
         if i == 1:
             x, y = arc_point(i, len(SAMUEL), 185, 120)
             parts.append(callout(x, y, "TABERNACLE", ["at Shiloh"], "1 Sam 1:3, 24; 3:3", offset=-50))
