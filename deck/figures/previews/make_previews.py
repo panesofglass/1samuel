@@ -52,19 +52,19 @@ STYLE = """
 
 SAMUEL = [
     ("A", ["Samuel’s", "birth"], "1 Sam 1–2"),
-    ("B", ["Eli’s house", "corrupt"], "2:12–3:21"),
+    ("B", ["Eli’s house", "corrupt"], "1 Sam 2–3"),
     ("C", ["Ark lost", "and returned"], "1 Sam 4–7"),
     ("D", ["Kingdom", "established"], "1 Sam 8–12"),
-    ("E", ["Saul’s", "fall"], "13:1–15:33"),
-    ("F", ["David in", "Saul’s house"], "15:34–20:42"),
+    ("E", ["Saul’s", "fall"], "1 Sam 13–15"),
+    ("F", ["David in", "Saul’s house"], "1 Sam 16–20"),
     ("G", ["Saul vs", "David"], "1 Sam 21–27"),
     ("H", ["Saul’s", "death", "house falls"], "1 Sam 28–2 Sam 1"),
-    ("G′", ["Two houses", "conflict"], "2:1–4:12"),
-    ("F′", ["David", "as king"], "5:1–9:13"),
-    ("E′", ["David’s", "fall"], "10:1–12:31"),
-    ("D′", ["Absalom’s", "rise"], "13:1–15:12"),
-    ("C′", ["David’s exile", "and return"], "15:13–19:43"),
-    ("B′", ["Sheba’s", "rebellion"], "20:1–26"),
+    ("G′", ["Two houses", "conflict"], "2 Sam 2–4"),
+    ("F′", ["David", "as king"], "2 Sam 5–9"),
+    ("E′", ["David’s", "fall"], "2 Sam 10–12"),
+    ("D′", ["Absalom’s", "rise"], "2 Sam 13–15"),
+    ("C′", ["David’s exile", "and return"], "2 Sam 15–19"),
+    ("B′", ["Sheba’s", "rebellion"], "2 Sam 20"),
     ("A′", ["The true", "king"], "2 Sam 21–24"),
 ]
 
