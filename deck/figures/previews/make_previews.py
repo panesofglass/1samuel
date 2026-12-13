@@ -198,7 +198,7 @@ def samuel_with_kings():
             parts.append(callout(x, y, "TABERNACLE", ["at Shiloh"], "1 Sam 1:3, 24; 3:3", offset=-50))
         if i == 9:
             x, y = arc_point(i, len(SAMUEL), 185, 120)
-            parts.append(callout(x, y, "TEMPLE", ["House promised"], "2 Sam 7", offset=30))
+            parts.append(callout(x, y, "TEMPLE", ["A house for God"], "2 Sam 7", offset=30))
     parts.extend([
         '<line x1="48" y1="238" x2="1052" y2="238" stroke="#e2ded4"/>',
         text(48, 264, "1 & 2 KINGS", "title"),
