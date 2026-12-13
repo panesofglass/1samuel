@@ -218,7 +218,7 @@ def samuel_with_kings():
 def continuous_samuel_kings():
     base, height = 330, 140
     parts = [
-        text(48, 38, "1 & 2 SAMUEL + 1 & 2 KINGS", "title"),
+        text(48, 38, "SAMUEL + KINGS", "title"),
         text(48, 63, "One continuous chiasm: the house established, then the house exiled", "subtitle"),
         text(65, 94, "1 & 2 SAMUEL", "label"),
         text(1035, 94, "1 & 2 KINGS", "label"),
@@ -293,7 +293,7 @@ def exodus_judges_stacked():
         text(48, 53, "The national pattern: preservation, God with his people, then exile", "subtitle"),
     ]
     parts.extend(stacked_layer("EXODUS – JUDGES", 76, 180, 90, "exodus", EXODUS_JUDGES, fill=True))
-    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 300, 405, 90, "samuel", SAMUEL_KINGS, fill=True))
+    parts.extend(stacked_layer("SAMUEL + KINGS", 300, 405, 90, "samuel", SAMUEL_KINGS, fill=True))
     return document(
         "Exodus through Judges stacked above Samuel and Kings",
         "Two matching horizontal arches align preservation, God's presence, leadership, and exile.",
@@ -309,7 +309,7 @@ def genesis_stacked():
     parts.extend(stacked_layer("GENESIS 12–50", 67, 135, 60, "genesis", GENESIS, fill=True))
     # Band titles clear the A-beat ref of the band above.
     parts.extend(stacked_layer("EXODUS – JUDGES", 218, 280, 60, "exodus", EXODUS_JUDGES, fill=True))
-    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 364, 425, 60, "samuel", SAMUEL_KINGS, fill=True))
+    parts.extend(stacked_layer("SAMUEL + KINGS", 364, 425, 60, "samuel", SAMUEL_KINGS, fill=True))
     return document(
         "Genesis stacked above Exodus through Judges and Samuel through Kings",
         "Three matching arches move from the promised family to God's presence and then to exile.",
