@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+<title id="title">Exodus through Judges stacked above Samuel and Kings</title>
+<desc id="desc">Two matching horizontal arches align preservation, God&#x27;s presence, leadership, and exile.</desc>
+<rect width="1100" height="500" fill="#fbfaf7"/>
+<style>
+.title { font: 700 22px 'Segoe UI', Arial, sans-serif; letter-spacing: 2.5px; fill: #1d1c19; }
+.subtitle { font: 14px 'Segoe UI', Arial, sans-serif; fill: #56534c; }
+.letter { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #fbfaf7; text-anchor: middle; dominant-baseline: central; }
+.label { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1d1c19; text-anchor: middle; }
+.role { font: 700 9.5px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; fill: #3e6472; text-anchor: middle; }
+.ref { font: 10px 'Segoe UI', Arial, sans-serif; fill: #8c877d; text-anchor: middle; }
+.footer { font: 11px 'Segoe UI', Arial, sans-serif; fill: #8c877d; }
+.samuel { fill: none; stroke: #8a5a2b; stroke-width: 4; stroke-linecap: round; }
+.kings { fill: none; stroke: #556b5d; stroke-width: 4; stroke-linecap: round; }
+.exodus { fill: none; stroke: #3e6472; stroke-width: 4; stroke-linecap: round; }
+.genesis { fill: none; stroke: #7b6b93; stroke-width: 4; stroke-linecap: round; }
+.luke { fill: none; stroke: #7b6b93; stroke-width: 4; stroke-linecap: round; }
+.book { font: 700 12px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; fill: #56534c; }
+.samuel-point { fill: #8a5a2b; stroke: #fbfaf7; stroke-width: 2; }
+.arc-samuel { fill: none; stroke: #8a5a2b; stroke-width: 4; stroke-linecap: round; }
+.arc-saul { fill: none; stroke: #556b5d; stroke-width: 4; stroke-linecap: round; }
+.arc-david { fill: none; stroke: #3e6472; stroke-width: 4; stroke-linecap: round; }
+.arc-eli { fill: none; stroke: #8a5a2b; stroke-width: 4; stroke-linecap: round; }
+.arc-samson { fill: none; stroke: #7b6b93; stroke-width: 4; stroke-linecap: round; }
+.arc-samuel-tl { fill: none; stroke: #3e6472; stroke-width: 4; stroke-linecap: round; }
+.arc-samuel-point { fill: #8a5a2b; stroke: #fbfaf7; stroke-width: 2; }
+.arc-saul-point { fill: #556b5d; stroke: #fbfaf7; stroke-width: 2; }
+.arc-david-point { fill: #3e6472; stroke: #fbfaf7; stroke-width: 2; }
+.arc-eli-point { fill: #8a5a2b; stroke: #fbfaf7; stroke-width: 2; }
+.arc-samson-point { fill: #7b6b93; stroke: #fbfaf7; stroke-width: 2; }
+.arc-samuel-tl-point { fill: #3e6472; stroke: #fbfaf7; stroke-width: 2; }
+.event-point { fill: #1d1c19; stroke: #fbfaf7; stroke-width: 2; }
+.axis { stroke: #cfc9bd; stroke-width: 1.5; }
+.tick { stroke: #cfc9bd; stroke-width: 1; }
+.tick-label { font: 9.5px 'Segoe UI', Arial, sans-serif; fill: #8c877d; text-anchor: middle; }
+.event-ref { font: 9.5px 'Segoe UI', Arial, sans-serif; fill: #8c877d; }
+.fill-samuel { fill: #8a5a2b; }
+.fill-saul { fill: #556b5d; }
+.fill-david { fill: #3e6472; }
+.fill-eli { fill: #8a5a2b; }
+.fill-samson { fill: #7b6b93; }
+.fill-samuel-tl { fill: #3e6472; }
+.kings-point { fill: #556b5d; stroke: #fbfaf7; stroke-width: 2; }
+.exodus-point { fill: #3e6472; stroke: #fbfaf7; stroke-width: 1.5; }
+.genesis-point { fill: #7b6b93; stroke: #fbfaf7; stroke-width: 1.5; }
+.luke-point { fill: #7b6b93; stroke: #fbfaf7; stroke-width: 1.5; }
+.text-start { text-anchor: start; }
+.text-mid { text-anchor: middle; }
+.text-end { text-anchor: end; }
+</style>
+<text class="title" x="48.0" y="32.0">EXODUS–JUDGES + SAMUEL–KINGS</text>
+<text class="subtitle" x="48.0" y="53.0">The national pattern: preservation, God with his people, then exile</text>
+<text class="book" x="48.0" y="76.0">EXODUS – JUDGES</text>
+<path class="exodus" d="M65,180 Q550,0 1035,180"/>
+<circle class="exodus-point" cx="65.0" cy="180.0" r="10"/>
+<text class="letter" x="65.0" y="180.0">A</text>
+<text class="role" x="65.0" y="196.0">PROPHET</text><text class="label" x="65.0" y="210.0">Moses</text><text class="label" x="65.0" y="225.0">born</text><text class="ref" x="65.0" y="240.0">Exod 1–2</text>
+<circle class="exodus-point" cx="186.2" cy="140.6" r="10"/>
+<text class="letter" x="186.2" y="140.6">B</text>
+<text class="label" x="186.2" y="156.6">Moses</text><text class="label" x="186.2" y="171.6">given to Pharaoh</text><text class="ref" x="186.2" y="186.6">Exod 2</text>
+<circle class="exodus-point" cx="307.5" cy="112.5" r="10"/>
+<text class="letter" x="307.5" y="112.5">C</text>
+<text class="role" x="307.5" y="128.5">COVENANT</text><text class="label" x="307.5" y="142.5">Covenant at Sinai</text><text class="label" x="307.5" y="157.5">God binds Israel</text><text class="ref" x="307.5" y="172.5">Exod 19–24</text>
+<circle class="exodus-point" cx="428.8" cy="95.6" r="10"/>
+<text class="letter" x="428.8" y="95.6">D</text>
+<text class="label" x="428.8" y="111.6">Levi vs Israel</text><text class="label" x="428.8" y="126.6">golden calf</text><text class="ref" x="428.8" y="141.6">Exod 32</text>
+<circle class="exodus-point" cx="550.0" cy="90.0" r="10"/>
+<text class="letter" x="550.0" y="90.0">E</text>
+<text class="role" x="550.0" y="106.0">PRIEST + HOUSE</text><text class="label" x="550.0" y="120.0">Tabernacle + priesthood</text><text class="label" x="550.0" y="135.0">God with his people</text><text class="ref" x="550.0" y="150.0">Exod 25–40; Lev 9</text>
+<circle class="exodus-point" cx="671.2" cy="95.6" r="10"/>
+<text class="letter" x="671.2" y="95.6">D′</text>
+<text class="label" x="671.2" y="111.6">Conquest</text><text class="label" x="671.2" y="126.6">of the land</text><text class="ref" x="671.2" y="141.6">Josh 1–12</text>
+<circle class="exodus-point" cx="792.5" cy="112.5" r="10"/>
+<text class="letter" x="792.5" y="112.5">C′</text>
+<text class="role" x="792.5" y="128.5">LEADER</text><text class="label" x="792.5" y="142.5">Joshua</text><text class="label" x="792.5" y="157.5">leads Israel</text><text class="ref" x="792.5" y="172.5">Josh 23–24</text>
+<circle class="exodus-point" cx="913.8" cy="140.6" r="10"/>
+<text class="letter" x="913.8" y="140.6">B′</text>
+<text class="label" x="913.8" y="156.6">Judges</text><text class="label" x="913.8" y="171.6">raised one by one</text><text class="ref" x="913.8" y="186.6">Judg 2–16</text>
+<circle class="exodus-point" cx="1035.0" cy="180.0" r="10"/>
+<text class="letter" x="1035.0" y="180.0">A′</text>
+<text class="role" x="1010.0" y="196.0">NO KING</text><text class="label" x="1010.0" y="210.0">No king</text><text class="label" x="1010.0" y="225.0">Right in own eyes</text><text class="ref" x="1010.0" y="240.0">Judg 17–21</text>
+<text class="book" x="48.0" y="300.0">SAMUEL + KINGS</text>
+<path class="samuel" d="M65,405 Q550,225 1035,405"/>
+<circle class="samuel-point" cx="65.0" cy="405.0" r="10"/>
+<text class="letter" x="65.0" y="405.0">A</text>
+<text class="role" x="65.0" y="421.0">PROPHET + PRIEST</text><text class="label" x="65.0" y="435.0">Samuel</text><text class="label" x="65.0" y="450.0">born and called</text><text class="ref" x="65.0" y="465.0">1 Sam 1–3</text>
+<circle class="samuel-point" cx="186.2" cy="365.6" r="10"/>
+<text class="letter" x="186.2" y="365.6">B</text>
+<text class="label" x="186.2" y="381.6">Samuel</text><text class="label" x="186.2" y="396.6">given to Eli</text><text class="ref" x="186.2" y="411.6">1 Sam 2–3</text>
+<circle class="samuel-point" cx="307.5" cy="337.5" r="10"/>
+<text class="letter" x="307.5" y="337.5">C</text>
+<text class="role" x="307.5" y="353.5">KING</text><text class="label" x="307.5" y="367.5">Samuel anoints</text><text class="label" x="307.5" y="382.5">David</text><text class="ref" x="307.5" y="397.5">1 Sam 16</text>
+<circle class="samuel-point" cx="428.8" cy="320.6" r="10"/>
+<text class="letter" x="428.8" y="320.6">D</text>
+<text class="label" x="428.8" y="336.6">Saul vs David</text><text class="label" x="428.8" y="351.6">the king turns</text><text class="ref" x="428.8" y="366.6">1 Sam 18–20</text>
+<circle class="samuel-point" cx="550.0" cy="315.0" r="10"/>
+<text class="letter" x="550.0" y="315.0">E</text>
+<text class="role" x="550.0" y="331.0">KING + HOUSE</text><text class="label" x="550.0" y="345.0">David’s house</text><text class="label" x="550.0" y="360.0">Solomon’s temple</text><text class="ref" x="550.0" y="375.0">2 Sam 7; 1 Kgs 5–8</text>
+<circle class="samuel-point" cx="671.2" cy="320.6" r="10"/>
+<text class="letter" x="671.2" y="320.6">D′</text>
+<text class="label" x="671.2" y="336.6">Kingdom</text><text class="label" x="671.2" y="351.6">divided</text><text class="ref" x="671.2" y="366.6">1 Kgs 12–16</text>
+<circle class="samuel-point" cx="792.5" cy="337.5" r="10"/>
+<text class="letter" x="792.5" y="337.5">C′</text>
+<text class="role" x="792.5" y="353.5">PROPHET</text><text class="label" x="792.5" y="367.5">Elijah + Elisha</text><text class="label" x="792.5" y="382.5">confront kings</text><text class="ref" x="792.5" y="397.5">1 Kgs 17–2 Kgs 7</text>
+<circle class="samuel-point" cx="913.8" cy="365.6" r="10"/>
+<text class="letter" x="913.8" y="365.6">B′</text>
+<text class="label" x="913.8" y="381.6">Exiled north</text><text class="label" x="913.8" y="396.6">no prophet left</text><text class="ref" x="913.8" y="411.6">2 Kgs 17</text>
+<circle class="samuel-point" cx="1035.0" cy="405.0" r="10"/>
+<text class="letter" x="1035.0" y="405.0">A′</text>
+<text class="role" x="1010.0" y="421.0">HOUSE</text><text class="label" x="1010.0" y="435.0">Judah exiled</text><text class="label" x="1010.0" y="450.0">Temple destroyed</text><text class="ref" x="1010.0" y="465.0">2 Kgs 18–25</text>
+</svg>
