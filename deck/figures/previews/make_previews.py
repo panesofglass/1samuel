@@ -72,7 +72,7 @@ KINGS = [
     ("A", ["Solomon +", "temple"], "1 Kgs 1–11"),
     ("B", ["Kingdom", "divided"], "1 Kgs 12–16"),
     ("C", ["Kings of", "Israel + Judah"], "1 Kgs 17–2 Kgs 11"),
-    ("D", ["Elijah +", "Elisha"], "1 Kgs 17–2 Kgs 7"),
+    ("D", ["Ahab’s death", "house falls"], "1 Kgs 21–22"),
     ("C′", ["Kings of", "Israel + Judah"], "2 Kgs 8–16"),
     ("B′", ["Northern", "kingdom falls"], "2 Kgs 17"),
     ("A′", ["Judah, exile,", "temple destroyed"], "2 Kgs 18–25"),
@@ -131,6 +131,14 @@ def callout(x, y, role, lines, ref, offset=24):
     return "".join(parts)
 
 
+def stacked_text(x, y, rows):
+    assert len(rows) >= 2
+    classes = ["label"] * (len(rows) - 1) + ["ref"]
+    return "".join(
+        text(x, y + 15 * i, value, classes[i]) for i, value in enumerate(rows)
+    )
+
+
 def document(title, description, body):
     assert title and description and body
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
@@ -160,6 +168,13 @@ def samuel_alone():
     )
 
 
+SAMUEL_LABELS = {
+    0: ["Samuel’s birth", "1 Sam 1–2"],
+    7: ["Saul’s death", "house falls", "1 Sam 28–2 Sam 1"],
+    14: ["The true king", "2 Sam 21–24"],
+}
+
+
 def samuel_with_kings():
     parts = [
         text(48, 31, "1 & 2 SAMUEL", "title"),
@@ -168,9 +183,8 @@ def samuel_with_kings():
     for i, (letter, lines, ref) in enumerate(SAMUEL):
         x, y = arc_point(i, len(SAMUEL), 185, 120)
         parts.append(f"<g>{point(x, y, letter, 'samuel', 13)}</g>")
-        if i in (0, 7, 14):
-            parts.append(text(x, y + 28, " ".join(lines), "label"))
-            parts.append(text(x, y + 43, ref, "ref"))
+        if i in SAMUEL_LABELS:
+            parts.append(stacked_text(x, y + 28, SAMUEL_LABELS[i]))
         if i == 1:
             x, y = arc_point(i, len(SAMUEL), 185, 120)
             parts.append(callout(x, y, "TABERNACLE", ["at Shiloh"], "1 Sam 1:3, 24; 3:3", offset=-50))
