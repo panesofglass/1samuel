@@ -51,21 +51,21 @@ STYLE = """
 """
 
 SAMUEL = [
-    ("A", ["Samuel’s", "birth"], "1:1–2:11"),
+    ("A", ["Samuel’s", "birth"], "1 Sam 1–2"),
     ("B", ["Eli’s house", "corrupt"], "2:12–3:21"),
     ("C", ["Ark exiled", "and returned"], "4:1–7:17"),
     ("D", ["Saul’s", "rise"], "8:1–12:25"),
     ("E", ["Saul’s", "fall"], "13:1–15:33"),
     ("F", ["David in", "Saul’s house"], "15:34–20:42"),
     ("G", ["Saul versus", "David"], "21:1–27:12"),
-    ("H", ["Saul’s", "death"], "28:1–2 Sam 1:27"),
+    ("H", ["Saul’s", "death", "house falls"], "1 Sam 28–2 Sam 1"),
     ("G′", ["Two houses", "conflict"], "2:1–4:12"),
     ("F′", ["David", "as king"], "5:1–9:13"),
     ("E′", ["David’s", "fall"], "10:1–12:31"),
     ("D′", ["Absalom’s", "rise"], "13:1–15:12"),
     ("C′", ["David’s exile", "and return"], "15:13–19:43"),
     ("B′", ["Sheba’s", "rebellion"], "20:1–26"),
-    ("A′", ["The true", "king"], "21:1–24:25"),
+    ("A′", ["The true", "king"], "2 Sam 21–24"),
 ]
 
 KINGS = [
@@ -109,13 +109,12 @@ def point(x, y, letter, kind, radius=16):
 
 
 def labeled_point(x, y, letter, lines, ref, kind, radius=16):
-    assert len(lines) == 2 and ref
-    return "<g>" + "".join([
-        point(x, y, letter, kind, radius),
-        text(x, y + radius + 12, lines[0], "label"),
-        text(x, y + radius + 28, lines[1], "label"),
-        text(x, y + radius + 44, ref, "ref"),
-    ]) + "</g>"
+    assert len(lines) >= 2 and ref
+    parts = [point(x, y, letter, kind, radius)]
+    for i, line in enumerate(lines):
+        parts.append(text(x, y + radius + 12 + 16 * i, line, "label"))
+    parts.append(text(x, y + radius + 12 + 16 * len(lines), ref, "ref"))
+    return "<g>" + "".join(parts) + "</g>"
 
 
 def callout(x, y, role, lines, ref, offset=24):
