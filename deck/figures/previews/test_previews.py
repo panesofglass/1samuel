@@ -60,7 +60,8 @@ class StackedPreviewTests(unittest.TestCase):
     def test_genesis_layer_is_added_without_losing_lower_layers(self):
         root, labels = self.labels("08-genesis-stacked.svg")
         for label in ("Sarah + Isaac", "Jacob chosen", "Jacob becomes Israel",
-                      "Joseph + Judah", "Egypt", "Tabernacle + priesthood",
+                      "Brothers at strife", "Joseph rises", "Joseph or Judah?",
+                      "Egypt", "Tabernacle + priesthood",
                       "No king", "David’s house", "Temple destroyed"):
             with self.subTest(label=label):
                 self.assertIn(label, labels)

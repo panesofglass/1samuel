@@ -272,11 +272,11 @@ EXODUS_JUDGES = [
     ("PROPHET", ["Moses", "born"], "Exod 1–2"),
     ("", ["Moses", "given to Pharaoh"], "Exod 2"),
     ("COVENANT", ["Covenant at Sinai", "God binds Israel"], "Exod 19–24"),
-    ("", ["Forty years", "in wilderness"], "Num 14; 33"),
+    ("", ["Levi vs Israel", "golden calf"], "Exod 32"),
     ("PRIEST + HOUSE", ["Tabernacle + priesthood", "God with his people"], "Exod 25–40; Lev 9"),
-    ("", ["Conquest", "of the land"], "Josh 1–24"),
+    ("", ["Conquest", "of the land"], "Josh 1–12"),
     ("LEADER", ["Joshua", "leads Israel"], "Josh 23–24"),
-    ("", ["Judges", "and cycles"], "Judg 2–16"),
+    ("", ["Judges", "raised one by one"], "Judg 2–16"),
     ("NO KING", ["No king", "Right in own eyes"], "Judg 17–21"),
 ]
 
@@ -284,11 +284,11 @@ GENESIS = [
     ("HOUSE", ["Sarah + Isaac", "A promised son"], "Gen 17–21"),
     ("", ["Isaac", "given on Moriah"], "Gen 22"),
     ("ROYAL LINE", ["Jacob chosen", "The younger son"], "Gen 28–31"),
-    ("", ["Rachel + Leah", "Family conflict"], "Gen 29–31"),
+    ("", ["Jacob vs Esau", "brothers at odds"], "Gen 25–27"),
     ("COVENANT", ["Jacob becomes Israel", "A family becomes a nation"], "Gen 32–35"),
-    ("", ["Twelve sons", "One family"], "Gen 35–37"),
-    ("FAMILY", ["Joseph + Judah", "Rivalry and preservation"], "Gen 37–45"),
-    ("", ["Famine", "A way to Egypt"], "Gen 41–47"),
+    ("", ["Brothers at strife", "Joseph sold"], "Gen 37"),
+    ("FAMILY", ["Joseph rises", "brothers spared"], "Gen 39–45"),
+    ("", ["Joseph or Judah?", "who leads"], "Gen 49"),
     ("EXILE", ["Egypt", "Family preserved"], "Gen 46–50"),
 ]
 
@@ -296,16 +296,16 @@ SAMUEL_KINGS = [
     ("PROPHET + PRIEST", ["Samuel", "born and called"], "1 Sam 1–3"),
     ("", ["Samuel", "given to Eli"], "1 Sam 2–3"),
     ("KING", ["David", "chosen"], "1 Sam 16"),
-    ("", ["David", "made king"], "2 Sam 5–9"),
+    ("", ["Saul vs David", "the king turns"], "1 Sam 18–20"),
     ("KING + HOUSE", ["David’s house", "Solomon’s temple"], "2 Sam 7; 1 Kgs 5–8"),
     ("", ["Kingdom", "divided"], "1 Kgs 12–16"),
     ("PROPHET", ["Elijah + Elisha", "confront kings"], "1 Kgs 17–2 Kgs 7"),
-    ("", ["Israel", "exiled"], "2 Kgs 17"),
+    ("", ["Exiled north", "no prophet left"], "2 Kgs 17"),
     ("HOUSE", ["Judah exiled", "Temple destroyed"], "2 Kgs 18–25"),
 ]
 
 
-def stacked_layer(title, title_y, base, height, kind, beats):
+def stacked_layer(title, title_y, base, height, kind, beats, fill=False):
     assert len(beats) == 9 and title_y < base - height
     parts = [
         text(48, title_y, title, "book"),
@@ -313,7 +313,7 @@ def stacked_layer(title, title_y, base, height, kind, beats):
     ]
     for i, (role, lines, ref) in enumerate(beats):
         x, y = arc_point(i, len(beats), base, height)
-        labeled = i % 2 == 0 or i == 1
+        labeled = i % 2 == 0 or i == 1 or fill
         parts.append(f'<circle class="{kind}-point" cx="{x:.1f}" cy="{y:.1f}" r="10"/>')
         parts.append(text(x, y, ["A", "B", "C", "D", "E", "D′", "C′", "B′", "A′"][i], "letter"))
         if labeled:
@@ -326,8 +326,8 @@ def exodus_judges_stacked():
         text(48, 32, "EXODUS–JUDGES + SAMUEL–KINGS", "title"),
         text(48, 53, "The national pattern: preservation, God with his people, then exile", "subtitle"),
     ]
-    parts.extend(stacked_layer("EXODUS – JUDGES", 76, 180, 90, "exodus", EXODUS_JUDGES))
-    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 300, 405, 90, "samuel", SAMUEL_KINGS))
+    parts.extend(stacked_layer("EXODUS – JUDGES", 76, 180, 90, "exodus", EXODUS_JUDGES, fill=True))
+    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 300, 405, 90, "samuel", SAMUEL_KINGS, fill=True))
     return document(
         "Exodus through Judges stacked above Samuel and Kings",
         "Two matching horizontal arches align preservation, God's presence, leadership, and exile.",
@@ -340,9 +340,9 @@ def genesis_stacked():
         text(48, 30, "GENESIS + EXODUS–JUDGES + SAMUEL–KINGS", "title"),
         text(48, 51, "The family story becomes the national story", "subtitle"),
     ]
-    parts.extend(stacked_layer("GENESIS 12–50", 67, 135, 60, "genesis", GENESIS))
-    parts.extend(stacked_layer("EXODUS – JUDGES", 207, 280, 60, "exodus", EXODUS_JUDGES))
-    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 352, 425, 60, "samuel", SAMUEL_KINGS))
+    parts.extend(stacked_layer("GENESIS 12–50", 67, 135, 60, "genesis", GENESIS, fill=True))
+    parts.extend(stacked_layer("EXODUS – JUDGES", 207, 280, 60, "exodus", EXODUS_JUDGES, fill=True))
+    parts.extend(stacked_layer("1&2 SAMUEL + 1&2 KINGS", 352, 425, 60, "samuel", SAMUEL_KINGS, fill=True))
     return document(
         "Genesis stacked above Exodus through Judges and Samuel through Kings",
         "Three matching arches move from the promised family to God's presence and then to exile.",
