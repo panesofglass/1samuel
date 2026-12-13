@@ -360,7 +360,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Transition** Hand it to them.
 
-### Dive: Samuel, Kings, Luke-Acts
+## Slide 9: Samuel, Kings, Luke-Acts
 
 **Figure** figures/previews/10-samuel-kings-luke-acts.svg | Samuel, Kings, and Luke-Acts, stacked.
 
@@ -372,7 +372,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 
 **Detail** The message goes out. The kingdom spreads.
 
-## Slide 9: The Flips
+## Slide 10: The Flips
 
 **Highlights**
 
@@ -423,7 +423,7 @@ Slides carry figures. The brief points and the spoken argument live in the speak
 - Flip: the message goes out from Jerusalem and spreads the kingdom (Acts 1:8).
 - Creation is set free from decay (Rom 8:19–23). God reconciles all things (Col 1:20).
 
-## Slide 10: Conclusion
+## Slide 11: Conclusion
 
 **Highlights**
 
