@@ -54,7 +54,7 @@ SAMUEL = [
     ("A", ["Samuel’s", "birth"], "1 Sam 1–2"),
     ("B", ["Eli’s house", "corrupt"], "1 Sam 2–3"),
     ("C", ["Ark lost", "and returned"], "1 Sam 4–7"),
-    ("D", ["Kingdom", "established"], "1 Sam 8–12"),
+    ("D", ["Saul’s", "rise"], "1 Sam 8–12"),
     ("E", ["Saul’s", "fall"], "1 Sam 13–15"),
     ("F", ["David in", "Saul’s house"], "1 Sam 16–20"),
     ("G", ["Saul vs", "David"], "1 Sam 21–27"),
